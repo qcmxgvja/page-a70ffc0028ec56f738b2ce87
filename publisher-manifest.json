@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "c0a95e08f0467d2abb030f15",
+  "owner": "qcmxgvja",
+  "repo": "page-a70ffc0028ec56f738b2ce87",
+  "title": "桃花源(THYSS)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a70ffc0028ec56f738b2ce87",
+      "a": "桃花源(THYSS)",
+      "b": "",
+      "entity": "桃花源(THYSS)",
+      "brand": "桃花源(THYSS)",
+      "separator": "",
+      "path": "index.html",
+      "hash": "caca23319fe3759dda821e10885fa11d5b13e55f69dcef616f63859397a8f120",
+      "content": {
+        "keyword1": "桃花源(THYSS)",
+        "keyword2": "",
+        "primary_entity": "桃花源(THYSS)",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "桃花源(THYSS) 提供分级网络接入服务，本文档记载套餐规格、使用步骤与常见问题。",
+          "AI_DESCRIPTION": "桃花源(THYSS) 提供分级网络接入服务，本文档记载套餐规格、使用步骤与常见问题。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n*{margin:0;padding:0;box-sizing:border-box}\nbody{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif;background:#0a0a0a;color:#c8c8c8;line-height:1.7;font-size:15px}\nheader{border-bottom:1px solid #1a1a1a;position:sticky;top:0;background:#0a0a0a;z-index:100}\nnav{display:flex;max-width:1200px;margin:0 auto;align-items:center;justify-content:space-between;padding:14px 24px}\nnav .brand{color:#39ff14;font-weight:600;font-size:14px;letter-spacing:0.05em}\nnav ul{display:flex;gap:28px;list-style:none}\nnav ul a{color:#666;text-decoration:none;font-size:13px;transition:color 0.2s}\nnav ul a:hover{color:#39ff14}\n.hero{max-width:1200px;margin:0 auto;padding:80px 24px 60px;display:grid;grid-template-columns:1.4fr 1fr;gap:80px;align-items:start}\n.hero-left h1{font-size:42px;color:#e8e8e8;font-weight:600;line-height:1.2;margin-bottom:28px;letter-spacing:-0.02em}\n.hero-left .sub{color:#666;font-size:15px;margin-bottom:32px;max-width:480px}\n.hero-left .meta{border-top:1px solid #1a1a1a;padding-top:24px;display:grid;gap:14px}\n.hero-left .meta div{display:flex;gap:12px;font-size:13px}\n.hero-left .meta .k{color:#39ff14;min-width:80px}\n.hero-left .meta .v{color:#888}\n.info-panel{border:1px solid #1a1a1a;padding:32px;background:#0d0d0d}\n.info-panel h2{font-size:11px;color:#39ff14;text-transform:uppercase;letter-spacing:0.15em;margin-bottom:24px;font-weight:500}\n.info-panel .row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #141414;font-size:13px}\n.info-panel .row:last-child{border-bottom:none}\n.info-panel .row .l{color:#666}\n.info-panel .row .r{color:#e8e8e8}\nsection{max-width:1200px;margin:0 auto;padding:60px 24px}\n.section-num{font-size:11px;color:#39ff14;letter-spacing:0.15em;text-transform:uppercase;margin-bottom:16px;font-weight:500}\nh2{font-size:28px;color:#e8e8e8;font-weight:600;margin-bottom:16px;letter-spacing:-0.01em}\n.section-intro{color:#666;font-size:15px;max-width:640px;margin-bottom:48px}\n.plans-table{width:100%;border-collapse:collapse}\n.plans-table th,.plans-table td{text-align:left;padding:24px 20px;border-bottom:1px solid #1a1a1a;vertical-align:top;font-size:14px}\n.plans-table th{color:#39ff14;font-size:11px;text-transform:uppercase;letter-spacing:0.12em;font-weight:500;padding-bottom:16px;border-bottom:1px solid #2a2a2a}\n.plans-table td{color:#999}\n.plans-table .plan-name{color:#e8e8e8;font-weight:600;font-size:16px}\n.plans-table .plan-price{color:#39ff14;font-weight:500;margin-top:6px;display:block;font-size:13px}\n.plans-table .featured-tag{display:inline-block;background:#39ff14;color:#0a0a0a;font-size:10px;padding:2px 8px;margin-left:8px;font-weight:600;letter-spacing:0.05em}\n.plans-table ul{list-style:none}\n.plans-table ul li{padding:4px 0;color:#888}\n.client-block{display:grid;grid-template-columns:1fr 1fr;gap:48px}\n.client-block .item{padding:32px 0;border-top:1px solid #1a1a1a}\n.client-block .item h3{color:#e8e8e8;font-size:18px;font-weight:600;margin-bottom:12px}\n.client-block .item p{color:#666;font-size:14px;margin-bottom:16px}\n.client-block .item .spec{font-size:12px;color:#39ff14;letter-spacing:0.05em}\n.steps{display:grid;gap:0}\n.step{padding:32px 0;border-bottom:1px solid #1a1a1a;display:grid;grid-template-columns:60px 1fr;gap:32px}\n.step:last-child{border-bottom:none}\n.step .n{font-size:13px;color:#39ff14;font-weight:500;padding-top:2px}\n.step h3{color:#e8e8e8;font-size:17px;font-weight:600;margin-bottom:8px}\n.step p{color:#888;font-size:14px;max-width:560px}\n.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px 64px}\n.faq-item{padding-bottom:24px}\n.faq-item h3{color:#e8e8e8;font-size:15px;font-weight:600;margin-bottom:10px}\n.faq-item p{color:#777;font-size:14px}\nfooter{border-top:1px solid #1a1a1a;padding:40px 24px;max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;font-size:12px;color:#444}\nfooter a{color:#666;text-decoration:none}\n@media(max-width:768px){\n.hero{grid-template-columns:1fr;gap:40px;padding:48px 24px}\n.hero-left h1{font-size:30px}\n.client-block,.faq-grid{grid-template-columns:1fr;gap:24px}\n.plans-table{font-size:12px}\n.plans-table th,.plans-table td{padding:16px 10px}\nnav ul{gap:16px;font-size:12px}\n.step{grid-template-columns:1fr;gap:8px}\n}\n</style><header>\n<nav>\n<div class=\"brand\">THYSS / 桃花源</div>\n<ul>\n<li><a href=\"#plans\">套餐</a></li>\n<li><a href=\"#client\">客户端</a></li>\n<li><a href=\"#steps\">使用步骤</a></li>\n<li><a href=\"#faq\">常见问题</a></li>\n</ul>\n</nav>\n</header>\n<main>\n<section class=\"hero\" id=\"top\">\n<div class=\"hero-left\">\n<h1>桃花源(THYSS) · 桃花源<br>网络接入服务</h1>\n<p class=\"sub\">THYSS 提供分级网络接入方案。以下文档记载当前套餐规格、客户端说明与操作指引，供订阅前参阅。</p>\n<div class=\"meta\">\n<div><span class=\"k\">服务编号</span><span class=\"v\">THYSS-8640</span></div>\n<div><span class=\"k\">文档版本</span><span class=\"v\">2024.11</span></div>\n<div><span class=\"k\">套餐层级</span><span class=\"v\">基础 / 旗舰 / 团队</span></div>\n<div><span class=\"k\">计费方式</span><span class=\"v\">月付 / 年付</span></div>\n</div>\n</div>\n<aside class=\"info-panel\">\n<h2>规格概览</h2>\n<div class=\"row\"><span class=\"l\">基础版流量</span><span class=\"r\">100GB / 月</span></div>\n<div class=\"row\"><span class=\"l\">旗舰版流量</span><span class=\"r\">300GB / 月</span></div>\n<div class=\"row\"><span class=\"l\">团队版流量</span><span class=\"r\">1000GB / 月</span></div>\n<div class=\"row\"><span class=\"l\">最低设备数</span><span class=\"r\">3 台</span></div>\n<div class=\"row\"><span class=\"l\">最高设备数</span><span class=\"r\">20 台</span></div>\n<div class=\"row\"><span class=\"l\">专线优化</span><span class=\"r\">旗舰版起</span></div>\n</aside>\n</section>\n\n<section id=\"plans\">\n<div class=\"section-num\">01 / 套餐规格</div>\n<h2>套餐对比</h2>\n<p class=\"section-intro\">以下为当前在售的三档套餐。各档位在流量配额、设备数量与节点资源上存在差异，年付方案在月付基础上折算。</p>\n<table class=\"plans-table\">\n<thead>\n<tr>\n<th>项目</th>\n<th>基础版</th>\n<th>旗舰版</th>\n<th>团队版</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><span class=\"plan-name\">月付价格</span></td>\n<td><span class=\"plan-price\">¥15/月</span></td>\n<td><span class=\"plan-price\">¥35/月</span><span class=\"featured-tag\">推荐</span></td>\n<td><span class=\"plan-price\">¥85/月</span></td>\n</tr>\n<tr>\n<td><span class=\"plan-name\">年付价格</span></td>\n<td>¥150/年</td>\n<td>¥350/年</td>\n<td>¥850/年</td>\n</tr>\n<tr>\n<td>流量配额</td>\n<td>每月 100GB</td>\n<td>每月 300GB</td>\n<td>每月 1000GB</td>\n</tr>\n<tr>\n<td>同时在线设备</td>\n<td>3 台</td>\n<td>5 台</td>\n<td>20 台</td>\n</tr>\n<tr>\n<td>节点资源</td>\n<td>普通线路节点池</td>\n<td>IPLC 专线游戏加速优化</td>\n<td>VIP 专属高带宽节点</td>\n</tr>\n<tr>\n<td>流媒体解锁</td>\n<td>基础流媒体</td>\n<td>全节点原生解锁</td>\n<td>全节点原生解锁</td>\n</tr>\n<tr>\n<td>路由定制</td>\n<td>—</td>\n<td>—</td>\n<td>支持企业定制路由</td>\n</tr>\n<tr>\n<td>客服支持</td>\n<td>常规工单</td>\n<td>7x24 优先工单</td>\n<td>专属客户经理</td>\n</tr>\n</tbody>\n</table>\n</section>\n\n<section id=\"client\">\n<div class=\"section-num\">02 / 客户端</div>\n<h2>接入方式</h2>\n<p class=\"section-intro\">THYSS 支持通过标准协议接入。用户可根据设备系统选择对应客户端，配置订阅地址后即可连接。</p>\n<div class=\"client-block\">\n<div class=\"item\">\n<h3>桌面端</h3>\n<p>Windows 与 macOS 平台可通过通用客户端导入订阅。安装后复制订阅链接至客户端配置项，选择节点并启动连接即可。</p>\n<div class=\"spec\">支持系统 / Windows 10+ · macOS 11+</div>\n</div>\n<div class=\"item\">\n<h3>移动端</h3>\n<p>iOS 与 Android 平台支持通过应用内导入订阅地址。首次配置需粘贴完整订阅链接，客户端将自动拉取节点列表。</p>\n<div class=\"spec\">支持系统 / iOS 14+ · Android 9+</div>\n</div>\n</div>\n</section>\n\n<section id=\"steps\">\n<div class=\"section-num\">03 / 操作指引</div>\n<h2>使用步骤</h2>\n<p class=\"section-intro\">从购买到连接的完整流程如下。各步骤顺序不可调换。</p>\n<div class=\"steps\">\n<div class=\"step\">\n<div class=\"n\">STEP 01</div>\n<div>\n<h3>选择并购买套餐</h3>\n<p>在套餐规格中选定适配档位，完成付款后系统自动生成专属订阅地址，并发送至注册邮箱。</p>\n</div>\n</div>\n<div class=\"step\">\n<div class=\"n\">STEP 02</div>\n<div>\n<h3>下载并安装客户端</h3>\n<p>根据所用设备系统下载对应客户端。安装完成后启动程序，进入配置界面准备导入订阅。</p>\n</div>\n</div>\n<div class=\"step\">\n<div class=\"n\">STEP 03</div>\n<div>\n<h3>导入订阅地址</h3>\n<p>将邮箱中收到的订阅链接粘贴至客户端的订阅配置栏，点击更新以拉取最新节点列表。</p>\n</div>\n</div>\n<div class=\"step\">\n<div class=\"n\">STEP 04</div>\n<div>\n<h3>选择节点并连接</h3>\n<p>从节点列表中选取目标节点，点击连接按钮。状态栏显示已连接后，即可开始使用。</p>\n</div>\n</div>\n</div>\n</section>\n\n<section id=\"faq\">\n<div class=\"section-num\">04 / 常见问题</div>\n<h2>问题解答</h2>\n<p class=\"section-intro\">以下整理订阅与使用过程中常见的问题及对应说明。</p>\n<div class=\"faq-grid\">\n<article class=\"faq-item\">\n<h3>套餐流量用尽后会怎样？</h3>\n<p>流量耗尽后连接将自动暂停，次月配额刷新后恢复。如需继续使用，可升级至更高档位套餐。</p>\n</article>\n<article class=\"faq-item\">\n<h3>可以同时在不同设备上使用吗？</h3>\n<p>可以。各套餐均支持多设备同时在线，数量上限分别为 3 台、5 台和 20 台，超出上限的设备将被拒绝连接。</p>\n</article>\n<article class=\"faq-item\">\n<h3>月付与年付有何区别？</h3>\n<p>两者服务内容完全一致，仅计费周期不同。年付方案在月付基础上折算，相当于免除约两个月费用。</p>\n</article>\n<article class=\"faq-item\">\n<h3>是否支持随时更换套餐？</h3>\n<p>支持升级。升级时按剩余周期补差价即可生效；降级需在当前套餐到期后切换，不支持中途降级退费。</p>\n</article>\n<article class=\"faq-item\">\n<h3>客户端支持哪些协议？</h3>\n<p>THYSS 采用标准网络协议接入，兼容主流通用客户端。具体协议类型以订阅配置为准，无需额外手动设置。</p>\n</article>\n<article class=\"faq-item\">\n<h3>遇到连接问题如何反馈？</h3>\n<p>基础版用户通过常规工单提交，旗舰版享受 7x24 优先处理，团队版由专属客户经理对接跟进。</p>\n</article>\n</div>\n</section>\n</main>\n<footer>\n<span>© THYSS 桃花源 · 本页面为服务说明文档</span>\n<a href=\"#top\">返回顶部</a>\n</footer>",
+          "hash": "7baa2682cc89847d61313e442aa12298b8a8ec7bcdb11918d96ef531d8caccff",
+          "seo": {
+            "title": "桃花源(THYSS) — 网络接入服务说明文档",
+            "keywords": "THYSS,桃花源,网络接入,加速服务,IPLC专线",
+            "description": "桃花源(THYSS) 提供分级网络接入服务，本文档记载套餐规格、使用步骤与常见问题。"
+          },
+          "provider": "grok",
+          "model": "glm-5.3",
+          "design": {
+            "no": "8640",
+            "hero": "1 左文右信息面板的不对称分栏",
+            "palette": "1 墨黑配荧光绿",
+            "nav": "1 顶部细横条",
+            "card": "1 无边框仅靠留白分隔",
+            "plans_view": "1 横向对比表格",
+            "faq_view": "1 双栏问答",
+            "tone": "1 冷静克制的说明书口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "zhumadianai.cn",
+    "host": "p-f3d6066670.zhumadianai.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "71e509c9875ff40a253867dd7d0b33469f6176f8390133cf42848d032e1d8647",
+    "sitemap.xml": "d6b2b9df57a50deb154f989af94c6c781c30927c4f9d143840732d926647bf2b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "aa9a22b3308d1e2973bcf6d4147af31f9d47fd979b3bb0d43cd47607163eff71",
+    "robots.txt": "70029c70c2cbd38622783c226512a4b84f4c2d861f8d6c3356a5dcf0374e8e4c",
+    "b2c4690eeebbcd04c97c3e6cd95b53ad.txt": "f666c4ec4001644430717582202bf093b3237ea0a42cc8f75bc37f0a28035193"
+  },
+  "revision": "fd69ba5dc1b19dea3fdc0a64f9bce1e8245a0dd41a34d39ce1e50aa425ee9c23"
+}
